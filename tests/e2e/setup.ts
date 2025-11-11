@@ -15,6 +15,9 @@ export default async function () {
     execSync('php artisan db:seed --class=BarangSeeder --env=testing', { stdio: 'inherit' });
     execSync('php artisan db:seed --class=UserSeeder --env=testing', { stdio: 'inherit' });
     execSync('php artisan db:seed --class=FasilitasSeeder --env=testing', { stdio: 'inherit' });
+    execSync('php artisan db:seed --class=PelaporanSeeder --env=testing', { stdio: 'inherit' });
+    execSync('php artisan db:seed --class=StatusPelaporanSeeder --env=testing', { stdio: 'inherit' });
+    execSync('php artisan db:seed --class=FeedbackSeeder --env=testing', { stdio: 'inherit' });
 
     console.log('Database siap untuk E2E!');
 }
